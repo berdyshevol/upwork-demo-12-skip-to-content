@@ -1,5 +1,10 @@
 # Atelier — AI Inquiry Studio (demo)
 
+## Live demo
+
+https://upwork-demo-12-skip-to-content-4bcegg6vi-berdyshevols-projects.vercel.app
+
+
 Live demo for an art-gallery email assistant. Paste-in inbox of collector inquiries → a Claude-style server route streams a tone-appropriate draft reply → the gallerist edits, regenerates, and marks as sent. The system prompt lives on `/prompt` and is editable: change the voice, regenerate, see the tone shift.
 
 ## What this demonstrates
